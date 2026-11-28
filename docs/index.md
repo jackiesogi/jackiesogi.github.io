@@ -7,6 +7,10 @@ hide:
 
 <div class="hero" markdown>
 
+![Shou-Chi Chen](https://avatars.githubusercontent.com/u/87609690?v=4&s=400){ .hero-avatar .off-glb }
+
+<div class="hero-text" markdown>
+
 # Jackie (Shou-Chi) Chen
 
 <p class="hero-role">Embedded Firmware Engineer · M.S. in Computer Science @ NTUST</p>
@@ -21,6 +25,8 @@ Linux and C on Medium.
 [:fontawesome-brands-github: GitHub](https://github.com/jackiesogi){ .md-button }
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/jckchen-6a0b58252/){ .md-button }
 [:fontawesome-brands-medium: Blog](https://medium.com/@Jackiesogi){ .md-button }
+
+</div>
 
 </div>
 

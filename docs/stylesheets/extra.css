@@ -29,9 +29,35 @@
 }
 
 /* ---------- Home hero ---------- */
-.hero {
+.md-typeset .hero {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
   padding: 2rem 0 1rem;
-  max-width: 46rem;
+}
+
+.md-typeset .hero > p:first-child {
+  flex: none;
+  order: 2;
+  margin: 0 0 0 auto;
+}
+
+.md-typeset .hero-avatar {
+  display: block;
+  width: 11rem;
+  height: 11rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--md-default-bg-color);
+  box-shadow: 0 0 0 2px var(--md-accent-fg-color), 0 8px 24px rgb(0 0 0 / 15%);
+}
+
+.md-typeset .hero-text {
+  max-width: 44rem;
+}
+
+.md-typeset .hero-text h1 {
+  margin-top: 0;
 }
 
 .md-typeset .hero h1 {
@@ -137,6 +163,22 @@
 }
 
 @media screen and (max-width: 44.9375em) {
+  .md-typeset .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+  }
+
+  .md-typeset .hero > p:first-child {
+    order: 0;
+    margin: 0;
+  }
+
+  .md-typeset .hero-avatar {
+    width: 7rem;
+    height: 7rem;
+  }
+
   .md-typeset .hero h1 {
     font-size: 2rem;
   }
@@ -159,4 +201,9 @@
   background-color: var(--md-accent-fg-color);
   border-color: var(--md-accent-fg-color);
   color: #0f172a;
+}
+
+/* The hero name doesn't need a permalink, and on narrow screens it wraps */
+.md-typeset .hero .headerlink {
+  display: none;
 }
