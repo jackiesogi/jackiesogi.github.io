@@ -165,18 +165,21 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset .hero {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 1.2rem;
+    align-items: stretch;
+    gap: 1.5rem;
   }
 
+  /* Phone: photo above the name, centered, scaled with the screen width */
   .md-typeset .hero > p:first-child {
     order: 0;
+    align-self: center;
     margin: 0;
   }
 
   .md-typeset .hero-avatar {
-    width: 7rem;
-    height: 7rem;
+    width: min(65vw, 16rem);
+    height: auto;
+    aspect-ratio: 1;
   }
 
   .md-typeset .hero h1 {
