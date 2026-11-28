@@ -1,0 +1,85 @@
+site_name: Jackie Chen
+site_url: https://jackiesogi.github.io/
+site_author: Jackie (Shou-Chi) Chen
+site_description: >-
+  Jackie (Shou-Chi) Chen, embedded firmware engineer and M.S. student in
+  Computer Science at NTUST, working on Linux firmware rehosting.
+copyright: Copyright &copy; 2026 Jackie (Shou-Chi) Chen
+
+repo_url: https://github.com/jackiesogi
+repo_name: jackiesogi
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/chip
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.instant
+    - navigation.top
+    - toc.follow
+    - content.tooltips
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/solid/envelope
+      link: mailto:jck.tux@proton.me
+      name: Email
+    - icon: fontawesome/brands/github
+      link: https://github.com/jackiesogi
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/jckchen-6a0b58252/
+      name: LinkedIn
+    - icon: fontawesome/brands/medium
+      link: https://medium.com/@Jackiesogi
+      name: Medium
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - glightbox
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Experience: experience.md
+  - Education: education.md
+  - Projects: projects.md
+  - Writing: writing.md

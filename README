@@ -1,14 +1,18 @@
-Personal site — markdown to modern HTML via Pandoc.
+Personal site, written in Markdown and rendered with MkDocs + Material.
 
 Structure:
-  src/        Markdown source
-  templates/  Pandoc HTML template (with embedded CSS)
-  scripts/    Build script
-  dist/       Output (gitignored)
+  docs/                    Markdown content (one file per page)
+  docs/img/                Images
+  docs/stylesheets/        Small CSS overrides (hero, timeline, tag pills)
+  mkdocs.yml               Site config: navigation, theme, social links
+  .github/workflows/       Builds and publishes to the gh-pages branch on push to master
 
-Usage:
-  bash scripts/build.sh
-  cd dist && python3 -m http.server 8000
+Local preview:
+  uv venv && uv pip install -r requirements.txt
+  .venv/bin/mkdocs serve        # http://127.0.0.1:8000, live reload
 
-Note that currently the markdown to html styling process has not been
-fully done yet, we actually manually operate the index.html manually.
+Writing tips:
+  - Add a page: create docs/<name>.md and list it under `nav` in mkdocs.yml.
+  - Tag pills: a line of inline code followed by `{ .tags }` on the next line.
+  - Timeline: wrap `### Title` entries in <div class="timeline" markdown> ... </div>.
+  - Cards: see docs/projects.md (`<div class="grid cards" markdown>`).
