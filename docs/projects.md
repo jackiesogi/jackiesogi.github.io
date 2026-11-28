@@ -8,7 +8,7 @@ hide:
 
 <div class="grid cards" markdown>
 
--   :material-chart-line:{ .lg .middle } __[CJTrade](https://github.com/jackiesogi/CJTrade/tree/feature/db_integration)__
+-   :material-chart-line:{ .lg .middle } __[CJTrade](https://github.com/jackiesogi/CJTrade)__
 
     ---
 
